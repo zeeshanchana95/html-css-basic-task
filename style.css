@@ -1,0 +1,59 @@
+/* ===========================
+   General Page Styling
+=========================== */
+
+body {
+  background-color: #f8f8f8;
+  font-family: Arial, sans-serif;
+  margin: 30px;
+}
+
+/* Restaurant Name */
+
+h1 {
+  color: darkred;
+  font-family: Georgia, serif;
+  font-size: 40px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Element Selector */
+
+p {
+  color: #444;
+  font-family: Verdana, sans-serif;
+  font-size: 18px;
+  font-weight: normal;
+}
+
+/* Class Selector */
+
+.special-menu {
+  background-color: #fff3cd;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.special-menu h2 {
+  color: darkgreen;
+}
+
+.special-menu li {
+  font-size: 18px;
+}
+
+/* ID Selector */
+
+#contact {
+  background-color: #d1ecf1;
+  border: 2px solid #0c5460;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+#contact h2 {
+  color: #0c5460;
+  font-size: 28px;
+  font-weight: bold;
+}
